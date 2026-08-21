@@ -1,0 +1,124 @@
+<html><head>
+  <center>  <h1>Registration Form </h1></center>
+</head>
+<script>
+       function validateForm() {
+       let name = document.getElementById("Name").value;
+       let email = document.getElementById("Email").value;
+       let password = document.getElementById("Password").value;
+       let confirmPassword = document.getElementById("Confirm_password").value;
+       let gender = document.getElementById("Gender").value;
+       let dateOfBirth = document.getElementById("Date_of_Birth").value;
+       let country = document.getElementById("Country").value;
+       let phoneNumber = document.getElementById("Phone_number").value;
+        let address = document.getElementById("Address").value;
+       if (name  && email && password && confirmPassword && gender && dateOfBirth && country && phoneNumber && address  ) {
+          alert("Registration Success ");
+
+          } 
+else  if (!name  && !email && !password && !confirmPassword && !gender && !dateOfBirth && !country && !phoneNumber && !address  )   {
+	  alert("enter all fields");}
+else if(name){
+  alert("enter name");
+}
+else if(email){
+  alert("enter email");}
+  else if(password){
+  alert("enter password");}
+  else if(confirmPassword){
+  alert("enter confirm password");
+}
+else if(!gender){
+  alert("enter gender");}
+  else if(dateOfBirth){
+  alert("enter date of birth");}
+  else if(country){
+  alert("enter country");
+}
+else if(phoneNumber){
+  alert("enter phone number");}
+  else if(address){
+  alert("enter address");}
+
+else {
+              alert("Registration Success " );
+         }
+        }
+    </script>
+<center>
+<body>
+    <form>
+        <table>
+            <tr>
+                <td><label> Name </label></td>
+                <td> <input type="text"
+                      id="Name"
+                            name="name" 
+                          
+                            required  
+                            pattern="[A-Za-z ]{3,}"
+                            title="Name must contain only letters and be at least 3 characters long"></td>
+            </tr>
+            <tr>
+                <td><label> Email </label></td>
+                <td> <input type="email"  id="Email" name="email" ></td>
+            </tr>
+            <tr>
+                <td><label> Password </label></td>
+                <td> <input type="password" id="Password" name="password" 
+                            pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+                            title="Password must contain at least one number, one uppercase and lowercase letter, and at least 8 or more characters"></td>
+            </tr>
+            <tr>
+                <td><label> Confirm Password </label></td>
+                <td> <input type="password"  id="ConfirmPassword" name="confirm_password" 
+                            pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+                            title="Password must contain at least one number, one uppercase and lowercase letter, and at least 8 or more characters"></td>
+            </tr>
+            <tr>
+                <td><label> Gender </label></td>
+                <td>
+                    <input type="radio" name="gender" value="male" > Male
+                    <input type="radio" name="gender" value="female" >  Female
+                    <input type="radio" name="gender" value ="other" > Other
+                </td>  
+            </tr>
+            <tr>
+                <td><label> Date of Birth </label></td>
+                <td> <input type="date"  id="DateOfBirth" name="dob" ></td>
+            </tr>
+            <tr>    
+                <td><label> Country </label></td>
+                <td>
+                    <select name="country" id="Country" >
+                        <option value="India">India</option>
+                                                <option value="USA">USA</option>
+                        <option value="Canada">Canada</option>
+                        <option value="UK">UK</option>
+                        <option value="Australia">Australia</option>
+                    </select>
+                </td>   
+            </tr>
+            <tr>
+                <td><label> Phone Number </label></td>
+                <td> <input type="tel" id="PhoneNumber" name="phone" 
+                            pattern="[0-9]{10}"
+                            title="Phone number must be 10 digits"></td>
+            </tr>
+            <tr>
+                <td><label> Address </label></td>
+                <td> <textarea name="address" ></textarea></td>
+            </tr>
+            <tr>
+                <td><button type="submit">Register</button></td>
+                <td><a href="login.html">Already have an account? Login here</a></td>
+
+            </tr>
+                                    
+        </table>
+    </form>
+    
+</body>
+</center>
+
+</html>

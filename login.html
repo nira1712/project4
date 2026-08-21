@@ -1,0 +1,25 @@
+<html>
+<head>
+    <h1>Login Form </h1>
+   
+</head>
+<body>
+    <form>
+        <table>
+            <tr>
+                <td><label> Email </label></td>
+                <td> <input type="email" name="email" required></td>
+            </tr>
+            <tr>
+                <td><label> Password </label></td>
+                <td> <input type="password" name="password" required
+                            pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+                            title="Password must contain at least one number, one uppercase and lowercase letter, and at least 8 or more characters"></td>
+            </tr>
+            <tr>
+                <td colspan="2"><input type="submit" value="Login"></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
